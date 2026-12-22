@@ -1,0 +1,19 @@
+# OS & editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets & environment
+.env
+*.local
+
+# Office temp files
+~$*.doc
+~$*.docx
+
+# Python / ML (for Lab 6)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
